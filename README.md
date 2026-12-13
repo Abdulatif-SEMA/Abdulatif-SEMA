@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi there, I'm Abdulatif 👋
 
-<!--
-**Abdulatif-SEMA/Abdulatif-SEMA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer & Aspiring Cybersecurity Specialist (Purple Team) from Kyrgyzstan 🇰🇬.  
+Focused on building secure web services, network auditing tools, and embedded hardware prototypes.
 
-Here are some ideas to get you started:
+### 🎯 Current Focus
+- 🔐 Studying **Cybersecurity** (Red/Purple Team methodologies, network & firmware auditing)
+- ⚙️ Developing backend applications with **Python (FastAPI)** and **PostgreSQL**
+- 📡 Building hardware security & telemetry prototypes on **ESP32-S3** (PlatformIO / C++)
+- 🇨🇳 Preparing for a **Cybersecurity Bachelor's degree** in China (2027 intake)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+**Languages:** Python, C++, SQL, Bash, HTML/CSS  
+**Backend & DB:** FastAPI, Uvicorn, PostgreSQL, REST API  
+**Security & OS:** Linux, Network Auditing, Firmware Analysis, RF/NFC Prototyping (CC1101, PN532)  
+**Tools & Hardware:** Git, GitHub, VS Code, PlatformIO, ESP32-S3, Arduino  
+
+### 📌 Featured Projects
+- **[itadis-platform](https://github.com/Abdulatif-SEMA/itadis-platform)** — Full-stack multilingual educational platform built with FastAPI and PostgreSQL.
+- **[HiLink-Auditor](https://github.com/Abdulatif-SEMA/HiLink-Auditor)** — Python utility for local router and network security auditing.
+- **[booking-service-api](https://github.com/Abdulatif-SEMA/booking-service-api)** — RESTful backend API service built with FastAPI.
+
+### 📫 How to Reach Me
+- **GitHub:** [@Abdulatif-SEMA](https://github.com/Abdulatif-SEMA)
+- **Telegram:** [@твой_ник_в_телеграм](https://t.me/твой_ник_в_телеграм)
+- **Email:** твой_email@gmail.com
+
+---
+*⚡ Security is not a product, but a process.*
