@@ -22,8 +22,8 @@ Focused on building secure web services, network auditing tools, and embedded ha
 
 ### 📫 How to Reach Me
 - **GitHub:** [@Abdulatif-SEMA](https://github.com/Abdulatif-SEMA)
-- **Telegram:** [@твой_ник_в_телеграм](https://t.me/твой_ник_в_телеграм)
-- **Email:** твой_email@gmail.com
+- **Telegram:** [@acpro123](https://t.me/acpro123)
+- **Email:** acproacpro123@gmail.com
 
 ---
 *⚡ Security is not a product, but a process.*
